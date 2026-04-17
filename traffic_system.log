@@ -1,848 +1,243 @@
-2026-04-17 13:50:34,832 - __main__ - INFO - ============================================================
-2026-04-17 13:50:34,834 - __main__ - INFO - Starting Smart Traffic Control System v1.0.0
-2026-04-17 13:50:34,837 - __main__ - INFO - Saved models found in c:\Users\user\Downloads\AI-Based-Smart-Traffic-Light-System\AI-Based-Smart-Traffic-Light-System\ml_models — using them
-2026-04-17 13:50:34,840 - __main__ - INFO - ML ready (is_trained=True)
-2026-04-17 13:50:34,991 - __main__ - INFO - ============================================================
-2026-04-17 13:53:36,778 - __main__ - INFO - ============================================================
-2026-04-17 13:53:36,780 - __main__ - INFO - Starting Smart Traffic Control System v1.0.0
-2026-04-17 13:53:36,780 - __main__ - INFO - Saved models found in c:\Users\user\Downloads\AI-Based-Smart-Traffic-Light-System\AI-Based-Smart-Traffic-Light-System\ml_models — using them
-2026-04-17 13:53:36,781 - __main__ - INFO - ML ready (is_trained=True)
-2026-04-17 13:53:36,809 - __main__ - INFO - ============================================================
-2026-04-17 13:56:35,102 - backend.core.simulation - INFO - Initialised North: 13 vehicles
-2026-04-17 13:56:35,102 - backend.core.simulation - INFO - Initialised South: 10 vehicles
-2026-04-17 13:56:35,103 - backend.core.simulation - INFO - Initialised East: 7 vehicles
-2026-04-17 13:56:35,103 - backend.core.simulation - INFO - Initialised West: 7 vehicles
-2026-04-17 13:56:35,103 - backend.core.simulation - INFO - Simulation started — all tasks active
-2026-04-17 13:56:35,104 - backend.core.simulation - INFO - Vehicle spawner started
-2026-04-17 13:56:35,150 - backend.core.simulation - INFO - Emergency handler started
-2026-04-17 13:56:35,466 - backend.api.websocket - INFO - WebSocket client connected
-2026-04-17 13:56:40,494 - backend.core.simulation - INFO - Simulation stopped
-2026-04-17 13:56:40,496 - backend.core.simulation - INFO - Vehicle spawner cancelled
-2026-04-17 13:56:40,496 - backend.core.simulation - INFO - Emergency handler cancelled
-2026-04-17 13:56:40,611 - backend.api.websocket - ERROR - WebSocket error: received 1005 (no status received [internal]); then sent 1005 (no status received [internal])
-2026-04-17 13:56:43,788 - backend.api.routes.emergency - WARNING - MANUAL EMERGENCY: ambulance at North (priority 3)
-2026-04-17 13:56:49,632 - backend.core.simulation - INFO - Initialised North: 11 vehicles
-2026-04-17 13:56:49,633 - backend.core.simulation - INFO - Initialised South: 14 vehicles
-2026-04-17 13:56:49,633 - backend.core.simulation - INFO - Initialised East: 7 vehicles
-2026-04-17 13:56:49,634 - backend.core.simulation - INFO - Initialised West: 7 vehicles
-2026-04-17 13:56:49,634 - backend.core.simulation - INFO - Simulation started — all tasks active
-2026-04-17 13:56:49,636 - backend.core.simulation - INFO - Vehicle spawner started
-2026-04-17 13:56:49,661 - backend.core.simulation - INFO - Emergency handler started
-2026-04-17 13:56:49,972 - backend.api.websocket - INFO - WebSocket client connected
-2026-04-17 14:02:53,246 - backend.api.websocket - ERROR - WebSocket error: received 1001 (going away); then sent 1001 (going away)
-2026-04-17 14:02:55,786 - backend.api.websocket - INFO - WebSocket client connected
-2026-04-17 14:06:55,089 - backend.api.websocket - ERROR - WebSocket error: received 1001 (going away); then sent 1001 (going away)
-2026-04-17 14:06:58,202 - backend.api.websocket - INFO - WebSocket client connected
-2026-04-17 14:07:07,612 - backend.api.websocket - ERROR - WebSocket error: sent 1012 (service restart); no close frame received
-2026-04-17 14:07:07,617 - backend.core.simulation - INFO - Vehicle spawner cancelled
-2026-04-17 14:07:07,617 - backend.core.simulation - INFO - Emergency handler cancelled
-2026-04-17 14:07:17,422 - __main__ - INFO - ============================================================
-2026-04-17 14:07:17,424 - __main__ - INFO - Starting Smart Traffic Control System v1.0.0
-2026-04-17 14:07:17,425 - __main__ - INFO - Saved models found in c:\Users\user\Downloads\AI-Based-Smart-Traffic-Light-System\AI-Based-Smart-Traffic-Light-System\ml_models — using them
-2026-04-17 14:07:17,425 - __main__ - INFO - ML ready (is_trained=True)
-2026-04-17 14:07:17,449 - __main__ - INFO - ============================================================
-2026-04-17 14:07:17,813 - backend.api.websocket - INFO - WebSocket client connected
-2026-04-17 14:07:21,871 - backend.api.websocket - ERROR - WebSocket error: received 1001 (going away); then sent 1001 (going away)
-2026-04-17 14:07:24,170 - backend.core.simulation - INFO - Initialised North: 11 vehicles
-2026-04-17 14:07:24,171 - backend.core.simulation - INFO - Initialised South: 6 vehicles
-2026-04-17 14:07:24,173 - backend.core.simulation - INFO - Initialised East: 14 vehicles
-2026-04-17 14:07:24,173 - backend.core.simulation - INFO - Initialised West: 5 vehicles
-2026-04-17 14:07:24,174 - backend.core.simulation - INFO - Simulation started — all tasks active
-2026-04-17 14:07:24,177 - backend.core.simulation - INFO - Vehicle spawner started
-2026-04-17 14:07:24,203 - backend.core.emergency_detector - WARNING - EMERGENCY: School zone safety mode active
-2026-04-17 14:07:24,203 - backend.core.simulation - INFO - Emergency handler started
-2026-04-17 14:07:24,511 - backend.api.websocket - INFO - WebSocket client connected
-2026-04-17 14:08:34,684 - backend.core.emergency_detector - WARNING - EMERGENCY: Heavy congestion on East: 79 vehicles
-2026-04-17 14:08:34,684 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 14:08:39,192 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:08:41,213 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 14:09:11,298 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 14:09:15,805 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:09:17,821 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 14:10:27,495 - backend.core.emergency_detector - WARNING - EMERGENCY: Heavy congestion on West: 79 vehicles
-2026-04-17 14:10:27,496 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 14:10:32,013 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:10:34,023 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 14:11:04,988 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 14:11:09,502 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:11:11,506 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 14:11:51,654 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 14:11:56,166 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:11:58,183 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 14:12:27,091 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 14:12:31,593 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:12:33,596 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 14:12:34,694 - asyncio - ERROR - ConnectionClosedError exception in shielded future
-future: <Future finished exception=ConnectionClosedError(None, Close(code=<CloseCode.INTERNAL_ERROR: 1011>, reason='keepalive ping timeout'), None)>
-Traceback (most recent call last):
-  File "C:\Users\user\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\websockets\legacy\protocol.py", line 1301, in close_connection
-    await self.transfer_data_task
-  File "C:\Users\user\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\websockets\legacy\protocol.py", line 963, in transfer_data
-    message = await self.read_message()
-              ^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Users\user\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\websockets\legacy\protocol.py", line 1033, in read_message
-    frame = await self.read_data_frame(max_size=self.max_size)
-            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Users\user\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\websockets\legacy\protocol.py", line 1108, in read_data_frame
-    frame = await self.read_frame(max_size)
-            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Users\user\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\websockets\legacy\protocol.py", line 1165, in read_frame
-    frame = await Frame.read(
-            ^^^^^^^^^^^^^^^^^
-    ...<4 lines>...
-    )
-    ^
-  File "C:\Users\user\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\websockets\legacy\framing.py", line 68, in read
-    data = await reader(2)
-           ^^^^^^^^^^^^^^^
-  File "C:\Users\user\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\streams.py", line 769, in readexactly
-    await self._wait_for_data('readexactly')
-  File "C:\Users\user\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\streams.py", line 539, in _wait_for_data
-    await self._waiter
-asyncio.exceptions.CancelledError
-
-The above exception was the direct cause of the following exception:
-
-websockets.exceptions.ConnectionClosedError: sent 1011 (internal error) keepalive ping timeout; no close frame received
-2026-04-17 14:12:34,697 - backend.api.websocket - ERROR - WebSocket error: sent 1011 (internal error) keepalive ping timeout; no close frame received
-2026-04-17 14:12:40,303 - asyncio - ERROR - Task exception was never retrieved
-future: <Task finished name='Task-304' coro=<to_thread() done, defined at C:\Users\user\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\threads.py:12> exception=OperationalError('database or disk is full')>
-Traceback (most recent call last):
-  File "C:\Users\user\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\threads.py", line 25, in to_thread
-    return await loop.run_in_executor(None, func_call)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Users\user\AppData\Local\Python\pythoncore-3.14-64\Lib\concurrent\futures\thread.py", line 86, in run
-    result = ctx.run(self.task)
-  File "C:\Users\user\AppData\Local\Python\pythoncore-3.14-64\Lib\concurrent\futures\thread.py", line 73, in run
-    return fn(*args, **kwargs)
-  File "c:\Users\user\Downloads\AI-Based-Smart-Traffic-Light-System\AI-Based-Smart-Traffic-Light-System\backend\data\database.py", line 118, in save_traffic_data
-    conn.execute('''
-    ~~~~~~~~~~~~^^^^
-        INSERT INTO traffic_data (north, south, east, west, current_green)
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    ...<6 lines>...
-        current_green,
-        ^^^^^^^^^^^^^^
-    ))
-    ^^
-sqlite3.OperationalError: database or disk is full
-2026-04-17 14:12:58,825 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 14:13:03,336 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:13:05,350 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 14:13:27,641 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 14:13:32,153 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:13:34,177 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 14:14:22,013 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 14:14:26,519 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:14:28,532 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 14:14:56,787 - backend.core.emergency_detector - WARNING - EMERGENCY: Accident on East (confidence 130%)
-2026-04-17 14:14:56,787 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 14:15:01,299 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:15:03,314 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 14:15:28,613 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 14:15:33,120 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:15:35,122 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 14:15:54,352 - backend.core.emergency_detector - WARNING - EMERGENCY: Accident on West (confidence 70%)
-2026-04-17 14:15:54,352 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 14:15:58,860 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:16:00,865 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 14:16:25,209 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 14:16:29,715 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:16:31,738 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 14:16:55,993 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 14:17:00,496 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:17:02,507 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 14:17:31,803 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 14:17:36,306 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:17:38,311 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 14:18:04,549 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 14:18:08,250 - asyncio - ERROR - Task exception was never retrieved
-future: <Task finished name='Task-314' coro=<to_thread() done, defined at C:\Users\user\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\threads.py:12> exception=OperationalError('database or disk is full')>
-Traceback (most recent call last):
-  File "C:\Users\user\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\threads.py", line 25, in to_thread
-    return await loop.run_in_executor(None, func_call)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Users\user\AppData\Local\Python\pythoncore-3.14-64\Lib\concurrent\futures\thread.py", line 86, in run
-    result = ctx.run(self.task)
-  File "C:\Users\user\AppData\Local\Python\pythoncore-3.14-64\Lib\concurrent\futures\thread.py", line 73, in run
-    return fn(*args, **kwargs)
-  File "c:\Users\user\Downloads\AI-Based-Smart-Traffic-Light-System\AI-Based-Smart-Traffic-Light-System\backend\data\database.py", line 118, in save_traffic_data
-    conn.execute('''
-    ~~~~~~~~~~~~^^^^
-        INSERT INTO traffic_data (north, south, east, west, current_green)
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    ...<6 lines>...
-        current_green,
-        ^^^^^^^^^^^^^^
-    ))
-    ^^
-sqlite3.OperationalError: database or disk is full
-2026-04-17 14:18:09,051 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:18:11,057 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 14:18:11,264 - asyncio - ERROR - Task exception was never retrieved
-future: <Task finished name='Task-315' coro=<to_thread() done, defined at C:\Users\user\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\threads.py:12> exception=OperationalError('database or disk is full')>
-Traceback (most recent call last):
-  File "C:\Users\user\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\threads.py", line 25, in to_thread
-    return await loop.run_in_executor(None, func_call)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Users\user\AppData\Local\Python\pythoncore-3.14-64\Lib\concurrent\futures\thread.py", line 86, in run
-    result = ctx.run(self.task)
-  File "C:\Users\user\AppData\Local\Python\pythoncore-3.14-64\Lib\concurrent\futures\thread.py", line 73, in run
-    return fn(*args, **kwargs)
-  File "c:\Users\user\Downloads\AI-Based-Smart-Traffic-Light-System\AI-Based-Smart-Traffic-Light-System\backend\data\database.py", line 118, in save_traffic_data
-    conn.execute('''
-    ~~~~~~~~~~~~^^^^
-        INSERT INTO traffic_data (north, south, east, west, current_green)
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    ...<6 lines>...
-        current_green,
-        ^^^^^^^^^^^^^^
-    ))
-    ^^
-sqlite3.OperationalError: database or disk is full
-2026-04-17 14:18:38,375 - asyncio - ERROR - Task exception was never retrieved
-future: <Task finished name='Task-316' coro=<to_thread() done, defined at C:\Users\user\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\threads.py:12> exception=OperationalError('database or disk is full')>
-Traceback (most recent call last):
-  File "C:\Users\user\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\threads.py", line 25, in to_thread
-    return await loop.run_in_executor(None, func_call)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Users\user\AppData\Local\Python\pythoncore-3.14-64\Lib\concurrent\futures\thread.py", line 86, in run
-    result = ctx.run(self.task)
-  File "C:\Users\user\AppData\Local\Python\pythoncore-3.14-64\Lib\concurrent\futures\thread.py", line 73, in run
-    return fn(*args, **kwargs)
-  File "c:\Users\user\Downloads\AI-Based-Smart-Traffic-Light-System\AI-Based-Smart-Traffic-Light-System\backend\data\database.py", line 118, in save_traffic_data
-    conn.execute('''
-    ~~~~~~~~~~~~^^^^
-        INSERT INTO traffic_data (north, south, east, west, current_green)
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    ...<6 lines>...
-        current_green,
-        ^^^^^^^^^^^^^^
-    ))
-    ^^
-sqlite3.OperationalError: database or disk is full
-2026-04-17 14:18:45,493 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 14:18:49,996 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:18:52,009 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 14:19:17,266 - backend.core.emergency_detector - WARNING - EMERGENCY: Accident on East (confidence 90%)
-2026-04-17 14:19:17,267 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 14:19:21,768 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:19:23,773 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 14:20:02,582 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 14:20:07,092 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:20:09,099 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 14:20:32,346 - backend.core.emergency_detector - WARNING - EMERGENCY: Accident on West (confidence 90%)
-2026-04-17 14:20:32,346 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 14:20:36,857 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:20:38,870 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 14:20:56,731 - asyncio - ERROR - Task exception was never retrieved
-future: <Task finished name='Task-320' coro=<to_thread() done, defined at C:\Users\user\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\threads.py:12> exception=OperationalError('database or disk is full')>
-Traceback (most recent call last):
-  File "C:\Users\user\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\threads.py", line 25, in to_thread
-    return await loop.run_in_executor(None, func_call)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Users\user\AppData\Local\Python\pythoncore-3.14-64\Lib\concurrent\futures\thread.py", line 86, in run
-    result = ctx.run(self.task)
-  File "C:\Users\user\AppData\Local\Python\pythoncore-3.14-64\Lib\concurrent\futures\thread.py", line 73, in run
-    return fn(*args, **kwargs)
-  File "c:\Users\user\Downloads\AI-Based-Smart-Traffic-Light-System\AI-Based-Smart-Traffic-Light-System\backend\data\database.py", line 118, in save_traffic_data
-    conn.execute('''
-    ~~~~~~~~~~~~^^^^
-        INSERT INTO traffic_data (north, south, east, west, current_green)
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    ...<6 lines>...
-        current_green,
-        ^^^^^^^^^^^^^^
-    ))
-    ^^
-sqlite3.OperationalError: database or disk is full
-2026-04-17 14:21:04,283 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 14:21:08,808 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:21:10,813 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 14:21:32,217 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 14:21:36,733 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:21:38,737 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 14:22:20,408 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 14:22:24,923 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:22:26,930 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 14:22:53,353 - backend.core.emergency_detector - WARNING - EMERGENCY: Accident on East (confidence 90%)
-2026-04-17 14:22:53,354 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 14:22:57,860 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:22:59,863 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 14:23:39,457 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 14:23:43,960 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:23:45,963 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 14:24:09,289 - backend.core.emergency_detector - WARNING - EMERGENCY: Accident on West (confidence 130%)
-2026-04-17 14:24:09,289 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 14:24:13,796 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:24:15,809 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 14:24:39,013 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 14:24:43,518 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:24:45,533 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 14:24:48,711 - asyncio - ERROR - Task exception was never retrieved
-future: <Task finished name='Task-324' coro=<to_thread() done, defined at C:\Users\user\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\threads.py:12> exception=OperationalError('database or disk is full')>
-Traceback (most recent call last):
-  File "C:\Users\user\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\threads.py", line 25, in to_thread
-    return await loop.run_in_executor(None, func_call)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Users\user\AppData\Local\Python\pythoncore-3.14-64\Lib\concurrent\futures\thread.py", line 86, in run
-    result = ctx.run(self.task)
-  File "C:\Users\user\AppData\Local\Python\pythoncore-3.14-64\Lib\concurrent\futures\thread.py", line 73, in run
-    return fn(*args, **kwargs)
-  File "c:\Users\user\Downloads\AI-Based-Smart-Traffic-Light-System\AI-Based-Smart-Traffic-Light-System\backend\data\database.py", line 118, in save_traffic_data
-    conn.execute('''
-    ~~~~~~~~~~~~^^^^
-        INSERT INTO traffic_data (north, south, east, west, current_green)
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    ...<6 lines>...
-        current_green,
-        ^^^^^^^^^^^^^^
-    ))
-    ^^
-sqlite3.OperationalError: database or disk is full
-2026-04-17 14:25:10,846 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 14:25:15,368 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:25:17,383 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 14:25:48,888 - asyncio - ERROR - Task exception was never retrieved
-future: <Task finished name='Task-325' coro=<to_thread() done, defined at C:\Users\user\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\threads.py:12> exception=OperationalError('database or disk is full')>
-Traceback (most recent call last):
-  File "C:\Users\user\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\threads.py", line 25, in to_thread
-    return await loop.run_in_executor(None, func_call)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Users\user\AppData\Local\Python\pythoncore-3.14-64\Lib\concurrent\futures\thread.py", line 86, in run
-    result = ctx.run(self.task)
-  File "C:\Users\user\AppData\Local\Python\pythoncore-3.14-64\Lib\concurrent\futures\thread.py", line 73, in run
-    return fn(*args, **kwargs)
-  File "c:\Users\user\Downloads\AI-Based-Smart-Traffic-Light-System\AI-Based-Smart-Traffic-Light-System\backend\data\database.py", line 118, in save_traffic_data
-    conn.execute('''
-    ~~~~~~~~~~~~^^^^
-        INSERT INTO traffic_data (north, south, east, west, current_green)
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    ...<6 lines>...
-        current_green,
-        ^^^^^^^^^^^^^^
-    ))
-    ^^
-sqlite3.OperationalError: database or disk is full
-2026-04-17 14:25:51,807 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 14:25:56,320 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:25:58,340 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 14:26:09,942 - asyncio - ERROR - Task exception was never retrieved
-future: <Task finished name='Task-326' coro=<to_thread() done, defined at C:\Users\user\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\threads.py:12> exception=OperationalError('database or disk is full')>
-Traceback (most recent call last):
-  File "C:\Users\user\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\threads.py", line 25, in to_thread
-    return await loop.run_in_executor(None, func_call)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Users\user\AppData\Local\Python\pythoncore-3.14-64\Lib\concurrent\futures\thread.py", line 86, in run
-    result = ctx.run(self.task)
-  File "C:\Users\user\AppData\Local\Python\pythoncore-3.14-64\Lib\concurrent\futures\thread.py", line 73, in run
-    return fn(*args, **kwargs)
-  File "c:\Users\user\Downloads\AI-Based-Smart-Traffic-Light-System\AI-Based-Smart-Traffic-Light-System\backend\data\database.py", line 118, in save_traffic_data
-    conn.execute('''
-    ~~~~~~~~~~~~^^^^
-        INSERT INTO traffic_data (north, south, east, west, current_green)
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    ...<6 lines>...
-        current_green,
-        ^^^^^^^^^^^^^^
-    ))
-    ^^
-sqlite3.OperationalError: database or disk is full
-2026-04-17 14:26:20,602 - backend.core.emergency_detector - WARNING - EMERGENCY: Accident on East (confidence 90%)
-2026-04-17 14:26:20,602 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 14:26:25,106 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:26:27,116 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 14:27:06,782 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 14:27:11,285 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:27:13,293 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 14:27:36,604 - backend.core.emergency_detector - WARNING - EMERGENCY: Accident on West (confidence 130%)
-2026-04-17 14:27:36,605 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 14:27:41,118 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:27:43,123 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 14:28:15,486 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 14:28:19,995 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:28:22,001 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 14:28:46,197 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 14:28:50,719 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:28:52,730 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 14:29:28,380 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 14:29:32,882 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:29:34,897 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 14:30:01,147 - backend.core.emergency_detector - WARNING - EMERGENCY: Accident on East (confidence 90%)
-2026-04-17 14:30:01,147 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 14:30:05,648 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:30:07,659 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 14:30:51,332 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 14:30:55,842 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:30:57,844 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 14:31:28,102 - backend.core.emergency_detector - WARNING - EMERGENCY: Accident on West (confidence 130%)
-2026-04-17 14:31:28,102 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 14:31:32,615 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:31:34,617 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 14:32:13,149 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 14:32:17,651 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:32:19,657 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 14:32:46,921 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 14:32:51,429 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:32:53,435 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 14:33:25,902 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 14:33:30,412 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:33:32,417 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 14:33:55,702 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 14:34:00,205 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:34:02,222 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 14:34:22,437 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 14:34:26,949 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:34:28,966 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 14:34:47,126 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 14:34:51,635 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:34:53,644 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 14:35:16,906 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 14:35:21,418 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:35:23,431 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 14:35:45,658 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 14:35:50,162 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:35:52,174 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 14:36:14,363 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 14:36:18,870 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:36:20,877 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 14:36:41,067 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 14:36:45,575 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:36:47,584 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 14:37:12,848 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 14:37:17,357 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:37:19,368 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 14:37:40,605 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 14:37:45,109 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:37:47,115 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 14:38:08,383 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 14:38:12,902 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:38:14,916 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 14:38:32,184 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 14:38:36,688 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:38:38,706 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 14:38:56,879 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 14:39:01,397 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:39:03,398 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 14:39:20,630 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 14:39:25,140 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:39:27,142 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 14:39:49,385 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 14:39:53,896 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:39:55,911 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 14:40:18,107 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 14:40:22,613 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:40:24,625 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 14:40:41,794 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 14:40:46,306 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:40:48,309 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 14:41:08,531 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 14:41:13,045 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:41:15,048 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 14:41:51,515 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 14:41:56,019 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:41:58,028 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 14:42:27,327 - backend.core.emergency_detector - WARNING - EMERGENCY: Accident on East (confidence 90%)
-2026-04-17 14:42:27,327 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 14:42:31,839 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:42:33,846 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 14:43:11,948 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 14:43:16,477 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:43:18,496 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 14:43:45,828 - backend.core.emergency_detector - WARNING - EMERGENCY: Accident on West (confidence 130%)
-2026-04-17 14:43:45,829 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 14:43:50,343 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:43:52,349 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 14:44:33,125 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 14:44:37,633 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:44:39,640 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 14:45:03,963 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 14:45:08,475 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:45:10,480 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 14:45:36,877 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 14:45:41,391 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:45:43,396 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 14:46:09,971 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 14:46:14,477 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:46:16,481 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 14:46:55,158 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 14:46:59,659 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:47:01,676 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 14:47:24,945 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 14:47:29,466 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:47:31,479 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 14:47:55,795 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 14:48:00,316 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:48:02,333 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 14:48:25,668 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 14:48:30,181 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:48:32,267 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 14:49:08,078 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 14:49:12,600 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:49:14,617 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 14:49:37,983 - backend.core.emergency_detector - WARNING - EMERGENCY: Accident on East (confidence 130%)
-2026-04-17 14:49:37,983 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 14:49:42,494 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:49:44,509 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 14:50:23,471 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 14:50:27,983 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:50:30,008 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 14:50:56,379 - backend.core.emergency_detector - WARNING - EMERGENCY: Accident on West (confidence 130%)
-2026-04-17 14:50:56,380 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 14:51:00,896 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:51:02,916 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 14:51:38,459 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 14:51:42,975 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:51:44,976 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 14:52:11,218 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 14:52:15,735 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:52:17,751 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 14:52:50,287 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 14:52:54,792 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:52:56,795 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 14:53:16,959 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 14:53:21,471 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:53:23,473 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 14:53:57,035 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 14:54:01,551 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:54:03,560 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 14:54:25,771 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 14:54:30,283 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:54:32,292 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 14:55:08,849 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 14:55:13,357 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:55:15,366 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 14:55:37,644 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 14:55:42,150 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:55:44,165 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 14:56:21,681 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 14:56:26,185 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:56:28,191 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 14:56:54,517 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 14:56:59,028 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:57:01,038 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 14:57:36,585 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 14:57:41,088 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:57:43,095 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 14:58:12,413 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 14:58:16,921 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:58:18,942 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 14:58:45,228 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 14:58:49,735 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:58:51,743 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 14:59:11,955 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 14:59:16,462 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:59:18,469 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 14:59:52,132 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 14:59:56,647 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 14:59:58,658 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 15:00:21,834 - backend.core.emergency_detector - WARNING - EMERGENCY: Accident on East (confidence 90%)
-2026-04-17 15:00:21,835 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 15:00:26,338 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:00:28,345 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 15:01:00,742 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 15:01:05,251 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:01:07,257 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 15:01:31,471 - backend.core.emergency_detector - WARNING - EMERGENCY: Accident on West (confidence 90%)
-2026-04-17 15:01:31,471 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 15:01:35,987 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:01:37,988 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 15:02:04,381 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 15:02:08,897 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:02:10,934 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 15:02:34,222 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 15:02:38,729 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:02:40,734 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 15:03:15,190 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 15:03:19,697 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:03:21,718 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 15:03:52,039 - backend.core.emergency_detector - WARNING - EMERGENCY: Accident on East (confidence 90%)
-2026-04-17 15:03:52,039 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 15:03:56,568 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:03:58,575 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 15:04:19,834 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 15:04:24,350 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:04:26,351 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 15:04:43,524 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 15:04:48,033 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:04:50,040 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 15:05:15,431 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 15:05:19,933 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:05:21,936 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 15:05:44,183 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 15:05:48,689 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:05:50,697 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 15:06:13,968 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 15:06:18,478 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:06:20,486 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 15:06:40,674 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 15:06:45,182 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:06:47,197 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 15:07:05,399 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 15:07:09,907 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:07:11,922 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 15:07:25,365 - backend.core.simulation - WARNING - AUTO EMERGENCY: accident on North
-2026-04-17 15:07:39,409 - backend.core.emergency_detector - WARNING - EMERGENCY: School zone safety mode active
-2026-04-17 15:07:50,630 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 15:07:55,135 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:07:57,147 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 15:08:14,375 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 15:08:18,887 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:08:20,897 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 15:08:41,298 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 15:08:45,807 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:08:47,825 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 15:09:10,093 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 15:09:14,595 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:09:16,597 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 15:09:35,823 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 15:09:40,334 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:09:42,337 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 15:10:02,588 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 15:10:07,095 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:10:09,098 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 15:10:29,348 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 15:10:33,849 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:10:35,856 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 15:10:54,092 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 15:10:58,607 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:11:00,610 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 15:11:23,930 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 15:11:28,432 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:11:30,435 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 15:11:53,671 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 15:11:58,181 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:12:00,198 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 15:12:21,465 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 15:12:25,967 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:12:27,975 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 15:12:48,266 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 15:12:52,784 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:12:54,805 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 15:13:15,048 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 15:13:19,553 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:13:21,566 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 15:13:42,828 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 15:13:47,333 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:13:49,337 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 15:14:06,536 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 15:14:11,046 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:14:13,057 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 15:14:30,302 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 15:14:34,812 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:14:36,814 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 15:15:02,130 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 15:15:06,642 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:15:08,646 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 15:15:30,945 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 15:15:35,453 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:15:37,463 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 15:16:00,724 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 15:16:05,232 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:16:07,236 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 15:16:25,469 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 15:16:29,977 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:16:31,986 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 15:16:49,235 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 15:16:53,747 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:16:55,756 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 15:17:13,012 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 15:17:17,516 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:17:19,537 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 15:17:34,731 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 15:17:39,247 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:17:41,263 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 15:18:01,489 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 15:18:05,995 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:18:08,007 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 15:18:31,238 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 15:18:35,752 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:18:37,757 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 15:18:56,571 - backend.api.websocket - INFO - WebSocket client connected
-2026-04-17 15:18:59,002 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 15:19:03,506 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:19:05,511 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 15:19:31,504 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 15:19:36,006 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:19:38,021 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 15:20:04,001 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 15:20:08,517 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:20:10,526 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 15:20:34,559 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 15:20:39,066 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:20:41,087 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 15:21:05,112 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 15:21:09,626 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:21:11,646 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 15:21:29,326 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 15:21:33,846 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:21:35,850 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 15:21:53,261 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 15:21:57,764 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:21:59,778 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 15:22:20,347 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 15:22:24,849 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:22:26,862 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 15:22:44,321 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 15:22:48,825 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:22:50,832 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 15:23:08,308 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 15:23:12,826 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:23:14,836 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 15:23:35,394 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 15:23:39,896 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:23:41,916 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 15:24:05,504 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 15:24:10,016 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:24:12,029 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 15:24:33,395 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 15:24:37,910 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:24:39,917 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 15:25:02,682 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 15:25:07,196 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:25:09,212 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 15:25:32,726 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 15:25:37,236 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:25:39,243 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 15:25:57,693 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 15:26:02,206 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:26:04,225 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 15:26:21,604 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 15:26:26,121 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:26:28,135 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 15:26:45,488 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 15:26:50,002 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:26:52,013 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 15:27:11,552 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 15:27:16,066 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:27:18,076 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 15:27:39,849 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 15:27:44,355 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:27:46,372 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 15:28:09,205 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 15:28:13,715 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:28:15,724 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 15:28:34,164 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 15:28:38,670 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:28:40,675 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 15:29:03,474 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 15:29:07,996 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:29:10,005 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 15:29:33,833 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 15:29:38,336 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:29:40,347 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 15:30:06,370 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 15:30:10,886 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:30:12,896 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 15:30:34,631 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 15:30:36,725 - backend.api.routes.emergency - WARNING - MANUAL EMERGENCY: ambulance at West (priority 3)
-2026-04-17 15:30:39,141 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:30:41,144 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 15:32:52,298 - backend.api.websocket - ERROR - WebSocket error: received 1001 (going away); then sent 1001 (going away)
-2026-04-17 15:32:56,656 - backend.api.websocket - INFO - WebSocket client connected
-2026-04-17 15:35:13,040 - __main__ - INFO - ============================================================
-2026-04-17 15:35:13,041 - __main__ - INFO - Starting Smart Traffic Control System v1.0.0
-2026-04-17 15:35:13,042 - __main__ - INFO - Saved models found in c:\Users\user\Downloads\AI-Based-Smart-Traffic-Light-System\AI-Based-Smart-Traffic-Light-System\ml_models — using them
-2026-04-17 15:35:13,042 - __main__ - INFO - ML ready (is_trained=True)
-2026-04-17 15:35:13,071 - __main__ - INFO - ============================================================
-2026-04-17 15:35:13,319 - backend.api.websocket - INFO - WebSocket client connected
-2026-04-17 15:40:47,539 - backend.api.websocket - ERROR - WebSocket error: received 1001 (going away); then sent 1001 (going away)
-2026-04-17 15:40:51,386 - backend.core.simulation - INFO - Initialised North: 8 vehicles
-2026-04-17 15:40:51,387 - backend.core.simulation - INFO - Initialised South: 12 vehicles
-2026-04-17 15:40:51,388 - backend.core.simulation - INFO - Initialised East: 6 vehicles
-2026-04-17 15:40:51,389 - backend.core.simulation - INFO - Initialised West: 5 vehicles
-2026-04-17 15:40:51,393 - backend.core.simulation - INFO - Simulation started — all tasks active
-2026-04-17 15:40:51,404 - backend.core.simulation - INFO - Vehicle spawner started
-2026-04-17 15:40:51,921 - backend.core.emergency_detector - WARNING - EMERGENCY: School zone safety mode active
-2026-04-17 15:40:51,930 - backend.core.simulation - INFO - Emergency handler started
-2026-04-17 15:40:52,265 - backend.api.websocket - INFO - WebSocket client connected
-2026-04-17 15:42:02,877 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 15:42:07,385 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:42:09,415 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 15:42:39,726 - backend.core.emergency_detector - WARNING - EMERGENCY: Accident on West (confidence 130%)
-2026-04-17 15:42:39,726 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 15:42:44,235 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:42:46,238 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 15:43:21,504 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 15:43:26,005 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:43:28,016 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 15:43:54,840 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 15:43:59,343 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:44:01,355 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 15:44:35,577 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 15:44:40,086 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:44:42,095 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 15:45:06,889 - backend.core.emergency_detector - WARNING - EMERGENCY: Accident on East (confidence 130%)
-2026-04-17 15:45:06,890 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 15:45:11,394 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:45:13,415 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 15:45:45,381 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 15:45:49,885 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:45:51,894 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 15:46:15,735 - backend.core.emergency_detector - WARNING - EMERGENCY: Accident on West (confidence 130%)
-2026-04-17 15:46:15,735 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 15:46:20,242 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:46:22,251 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 15:46:49,290 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 15:46:53,794 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:46:55,804 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 15:47:19,384 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 15:47:23,895 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:47:25,899 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 15:47:59,136 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 15:48:03,655 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:48:05,664 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 15:48:31,616 - backend.core.emergency_detector - WARNING - EMERGENCY: Accident on East (confidence 90%)
-2026-04-17 15:48:31,617 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 15:48:36,135 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:48:38,145 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 15:49:01,938 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 15:49:06,454 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:49:08,464 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 15:49:32,284 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 15:49:36,798 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:49:38,813 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 15:50:04,727 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 15:50:09,233 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:50:11,244 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 15:50:50,453 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 15:50:54,974 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:50:56,985 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 15:51:22,661 - backend.core.emergency_detector - WARNING - EMERGENCY: Accident on South (confidence 90%)
-2026-04-17 15:51:22,661 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 15:51:27,164 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:51:29,175 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 15:52:02,289 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 15:52:06,793 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:52:08,794 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 15:52:34,602 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 15:52:39,114 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:52:41,125 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 15:53:22,495 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 15:53:27,005 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:53:29,020 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 15:53:53,917 - backend.core.emergency_detector - WARNING - EMERGENCY: Accident on North (confidence 90%)
-2026-04-17 15:53:53,918 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 15:53:58,434 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:54:00,454 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 15:54:34,906 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 15:54:39,410 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:54:41,424 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 15:55:06,351 - backend.core.emergency_detector - WARNING - EMERGENCY: Accident on South (confidence 90%)
-2026-04-17 15:55:06,351 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 15:55:10,854 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:55:12,864 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 15:55:33,669 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 15:55:38,189 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:55:40,204 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 15:55:57,790 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
-2026-04-17 15:56:02,294 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:56:04,305 - backend.core.intersection - INFO - GREEN on EW
-2026-04-17 15:56:29,329 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
-2026-04-17 15:56:33,834 - backend.core.intersection - INFO - ALL RED for 2.0s
-2026-04-17 15:56:35,854 - backend.core.intersection - INFO - GREEN on NS
-2026-04-17 15:56:48,736 - backend.api.routes.emergency - WARNING - MANUAL EMERGENCY: ambulance at West (priority 3)
-2026-04-17 16:04:59,104 - backend.api.websocket - INFO - WebSocket client connected
-2026-04-17 16:05:02,292 - backend.api.websocket - ERROR - WebSocket error: received 1001 (going away); then sent 1001 (going away)
-2026-04-17 16:05:02,529 - backend.api.websocket - ERROR - WebSocket error: received 1001 (going away); then sent 1001 (going away)
-2026-04-17 16:06:04,576 - backend.api.websocket - INFO - WebSocket client connected
+2026-04-16 05:46:00,841 - backend.main - INFO - ============================================================
+2026-04-16 05:46:00,842 - backend.main - INFO - Starting Smart Traffic Control System v1.0.0
+2026-04-16 05:46:00,844 - backend.main - INFO - No saved models found in C:\Users\HP\Desktop\AI-Based-Smart-Traffic-Light-System\ml_models
+2026-04-16 05:46:00,847 - backend.main - INFO - Training with 5000 samples...
+2026-04-16 05:46:00,851 - backend.ml.train - INFO - Generating 5000 synthetic training samples...
+2026-04-16 05:46:10,725 - backend.ml.train - INFO - Flow model     R²       : 0.996
+2026-04-16 05:46:14,527 - backend.ml.train - INFO - Congestion model accuracy: 0.991
+2026-04-16 05:46:15,811 - backend.main - INFO - Training complete: {'flow_r2': 0.9959191267462478, 'congestion_accuracy': 0.991, 'n_samples': 5000}
+2026-04-16 05:46:16,350 - backend.ml.predict - INFO - Models loaded from C:\Users\HP\Desktop\AI-Based-Smart-Traffic-Light-System\ml_models
+2026-04-16 05:46:16,352 - backend.main - INFO - ML ready (is_trained=True)
+2026-04-16 05:46:16,935 - backend.main - INFO - ============================================================
+2026-04-16 05:46:46,515 - backend.core.simulation - INFO - Initialised North: 11 vehicles
+2026-04-16 05:46:46,516 - backend.core.simulation - INFO - Initialised South: 6 vehicles
+2026-04-16 05:46:46,516 - backend.core.simulation - INFO - Initialised East: 13 vehicles
+2026-04-16 05:46:46,516 - backend.core.simulation - INFO - Initialised West: 15 vehicles
+2026-04-16 05:46:46,517 - backend.core.simulation - INFO - Simulation started — all tasks active
+2026-04-16 05:46:46,518 - backend.core.simulation - INFO - Vehicle spawner started
+2026-04-16 05:46:46,580 - backend.core.simulation - INFO - Emergency handler started
+2026-04-16 05:46:46,844 - backend.api.websocket - INFO - WebSocket client connected
+2026-04-16 05:47:05,534 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
+2026-04-16 05:47:10,050 - backend.core.intersection - INFO - ALL RED for 2.0s
+2026-04-16 05:47:12,065 - backend.core.intersection - INFO - GREEN on EW
+2026-04-16 05:47:23,625 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
+2026-04-16 05:47:28,142 - backend.core.intersection - INFO - ALL RED for 2.0s
+2026-04-16 05:47:30,157 - backend.core.intersection - INFO - GREEN on NS
+2026-04-16 05:47:48,404 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
+2026-04-16 05:47:52,911 - backend.core.intersection - INFO - ALL RED for 2.0s
+2026-04-16 05:47:54,912 - backend.core.intersection - INFO - GREEN on EW
+2026-04-16 05:47:59,024 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
+2026-04-16 05:48:03,527 - backend.core.intersection - INFO - ALL RED for 2.0s
+2026-04-16 05:48:05,542 - backend.core.intersection - INFO - GREEN on NS
+2026-04-16 05:48:19,371 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
+2026-04-16 05:48:23,886 - backend.core.intersection - INFO - ALL RED for 2.0s
+2026-04-16 05:48:25,888 - backend.core.intersection - INFO - GREEN on EW
+2026-04-16 05:48:30,063 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
+2026-04-16 05:48:34,574 - backend.core.intersection - INFO - ALL RED for 2.0s
+2026-04-16 05:48:36,584 - backend.core.intersection - INFO - GREEN on NS
+2026-04-16 05:48:40,731 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
+2026-04-16 05:48:45,249 - backend.core.intersection - INFO - ALL RED for 2.0s
+2026-04-16 05:48:47,252 - backend.core.intersection - INFO - GREEN on EW
+2026-04-16 05:48:51,351 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
+2026-04-16 05:48:56,226 - backend.core.intersection - INFO - ALL RED for 2.0s
+2026-04-16 05:48:58,241 - backend.core.intersection - INFO - GREEN on NS
+2026-04-16 05:49:03,351 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
+2026-04-16 05:49:07,857 - backend.core.intersection - INFO - ALL RED for 2.0s
+2026-04-16 05:49:09,865 - backend.core.intersection - INFO - GREEN on EW
+2026-04-16 05:49:13,963 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
+2026-04-16 05:49:18,466 - backend.core.intersection - INFO - ALL RED for 2.0s
+2026-04-16 05:49:20,468 - backend.core.intersection - INFO - GREEN on NS
+2026-04-16 05:49:58,405 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
+2026-04-16 05:50:02,911 - backend.core.intersection - INFO - ALL RED for 2.0s
+2026-04-16 05:50:04,926 - backend.core.intersection - INFO - GREEN on EW
+2026-04-16 05:50:14,277 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
+2026-04-16 05:50:18,788 - backend.core.intersection - INFO - ALL RED for 2.0s
+2026-04-16 05:50:20,801 - backend.core.intersection - INFO - GREEN on NS
+2026-04-16 05:50:31,328 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
+2026-04-16 05:50:35,837 - backend.core.intersection - INFO - ALL RED for 2.0s
+2026-04-16 05:50:37,848 - backend.core.intersection - INFO - GREEN on EW
+2026-04-16 05:50:41,959 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
+2026-04-16 05:50:46,473 - backend.core.intersection - INFO - ALL RED for 2.0s
+2026-04-16 05:50:48,474 - backend.core.intersection - INFO - GREEN on NS
+2026-04-16 05:50:59,958 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
+2026-04-16 05:51:04,471 - backend.core.intersection - INFO - ALL RED for 2.0s
+2026-04-16 05:51:06,482 - backend.core.intersection - INFO - GREEN on EW
+2026-04-16 05:51:10,582 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
+2026-04-16 05:51:15,095 - backend.core.intersection - INFO - ALL RED for 2.0s
+2026-04-16 05:51:17,100 - backend.core.intersection - INFO - GREEN on NS
+2026-04-16 05:51:21,202 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
+2026-04-16 05:51:25,711 - backend.core.intersection - INFO - ALL RED for 2.0s
+2026-04-16 05:51:27,725 - backend.core.intersection - INFO - GREEN on EW
+2026-04-16 05:51:31,820 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
+2026-04-16 05:51:36,324 - backend.core.intersection - INFO - ALL RED for 2.0s
+2026-04-16 05:51:38,341 - backend.core.intersection - INFO - GREEN on NS
+2026-04-16 05:51:46,544 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
+2026-04-16 05:51:51,059 - backend.core.intersection - INFO - ALL RED for 2.0s
+2026-04-16 05:51:53,075 - backend.core.intersection - INFO - GREEN on EW
+2026-04-16 05:51:57,165 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
+2026-04-16 05:52:01,669 - backend.core.intersection - INFO - ALL RED for 2.0s
+2026-04-16 05:52:03,671 - backend.core.intersection - INFO - GREEN on NS
+2026-04-16 05:52:08,784 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
+2026-04-16 05:52:13,289 - backend.core.intersection - INFO - ALL RED for 2.0s
+2026-04-16 05:52:15,305 - backend.core.intersection - INFO - GREEN on EW
+2026-04-16 05:52:19,389 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
+2026-04-16 05:52:23,899 - backend.core.intersection - INFO - ALL RED for 2.0s
+2026-04-16 05:52:25,913 - backend.core.intersection - INFO - GREEN on NS
+2026-04-16 05:52:31,016 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
+2026-04-16 05:52:35,520 - backend.core.intersection - INFO - ALL RED for 2.0s
+2026-04-16 05:52:37,535 - backend.core.intersection - INFO - GREEN on EW
+2026-04-16 05:52:41,636 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
+2026-04-16 05:52:46,149 - backend.core.intersection - INFO - ALL RED for 2.0s
+2026-04-16 05:52:48,165 - backend.core.intersection - INFO - GREEN on NS
+2026-04-16 05:52:52,257 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
+2026-04-16 05:52:56,759 - backend.core.intersection - INFO - ALL RED for 2.0s
+2026-04-16 05:52:58,767 - backend.core.intersection - INFO - GREEN on EW
+2026-04-16 05:53:03,936 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
+2026-04-16 05:53:08,440 - backend.core.intersection - INFO - ALL RED for 2.0s
+2026-04-16 05:53:10,452 - backend.core.intersection - INFO - GREEN on NS
+2026-04-16 05:53:14,640 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
+2026-04-16 05:53:19,148 - backend.core.intersection - INFO - ALL RED for 2.0s
+2026-04-16 05:53:21,151 - backend.core.intersection - INFO - GREEN on EW
+2026-04-16 05:53:25,314 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
+2026-04-16 05:53:29,819 - backend.core.intersection - INFO - ALL RED for 2.0s
+2026-04-16 05:53:31,834 - backend.core.intersection - INFO - GREEN on NS
+2026-04-16 05:53:35,963 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
+2026-04-16 05:53:40,466 - backend.core.intersection - INFO - ALL RED for 2.0s
+2026-04-16 05:53:42,475 - backend.core.intersection - INFO - GREEN on EW
+2026-04-16 05:53:46,649 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
+2026-04-16 05:53:51,165 - backend.core.intersection - INFO - ALL RED for 2.0s
+2026-04-16 05:53:53,172 - backend.core.intersection - INFO - GREEN on NS
+2026-04-16 05:53:57,274 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
+2026-04-16 05:54:01,776 - backend.core.intersection - INFO - ALL RED for 2.0s
+2026-04-16 05:54:03,783 - backend.core.intersection - INFO - GREEN on EW
+2026-04-16 05:54:09,035 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
+2026-04-16 05:54:13,549 - backend.core.intersection - INFO - ALL RED for 2.0s
+2026-04-16 05:54:15,564 - backend.core.intersection - INFO - GREEN on NS
+2026-04-16 05:54:19,649 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
+2026-04-16 05:54:24,162 - backend.core.intersection - INFO - ALL RED for 2.0s
+2026-04-16 05:54:26,167 - backend.core.intersection - INFO - GREEN on EW
+2026-04-16 05:54:30,247 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
+2026-04-16 05:54:34,757 - backend.core.intersection - INFO - ALL RED for 2.0s
+2026-04-16 05:54:36,766 - backend.core.intersection - INFO - GREEN on NS
+2026-04-16 05:54:40,849 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
+2026-04-16 05:54:45,360 - backend.core.intersection - INFO - ALL RED for 2.0s
+2026-04-16 05:54:47,363 - backend.core.intersection - INFO - GREEN on EW
+2026-04-16 05:54:51,454 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
+2026-04-16 05:54:55,955 - backend.core.intersection - INFO - ALL RED for 2.0s
+2026-04-16 05:54:57,974 - backend.core.intersection - INFO - GREEN on NS
+2026-04-16 05:55:02,074 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
+2026-04-16 05:55:06,588 - backend.core.intersection - INFO - ALL RED for 2.0s
+2026-04-16 05:55:08,594 - backend.core.intersection - INFO - GREEN on EW
+2026-04-16 05:55:12,684 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
+2026-04-16 05:55:17,189 - backend.core.intersection - INFO - ALL RED for 2.0s
+2026-04-16 05:55:19,203 - backend.core.intersection - INFO - GREEN on NS
+2026-04-16 05:55:23,300 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
+2026-04-16 05:55:27,804 - backend.core.intersection - INFO - ALL RED for 2.0s
+2026-04-16 05:55:29,811 - backend.core.intersection - INFO - GREEN on EW
+2026-04-16 05:55:33,934 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
+2026-04-16 05:55:38,449 - backend.core.intersection - INFO - ALL RED for 2.0s
+2026-04-16 05:55:40,454 - backend.core.intersection - INFO - GREEN on NS
+2026-04-16 05:55:44,535 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
+2026-04-16 05:55:49,043 - backend.core.intersection - INFO - ALL RED for 2.0s
+2026-04-16 05:55:51,048 - backend.core.intersection - INFO - GREEN on EW
+2026-04-16 05:55:55,136 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
+2026-04-16 05:55:59,649 - backend.core.intersection - INFO - ALL RED for 2.0s
+2026-04-16 05:56:01,656 - backend.core.intersection - INFO - GREEN on NS
+2026-04-16 05:56:05,763 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
+2026-04-16 05:56:10,266 - backend.core.intersection - INFO - ALL RED for 2.0s
+2026-04-16 05:56:12,269 - backend.core.intersection - INFO - GREEN on EW
+2026-04-16 05:56:16,507 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
+2026-04-16 05:56:21,015 - backend.core.intersection - INFO - ALL RED for 2.0s
+2026-04-16 05:56:23,016 - backend.core.intersection - INFO - GREEN on NS
+2026-04-16 05:56:27,105 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
+2026-04-16 05:56:31,611 - backend.core.intersection - INFO - ALL RED for 2.0s
+2026-04-16 05:56:33,618 - backend.core.intersection - INFO - GREEN on EW
+2026-04-16 05:56:37,705 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
+2026-04-16 05:56:42,216 - backend.core.intersection - INFO - ALL RED for 2.0s
+2026-04-16 05:56:44,230 - backend.core.intersection - INFO - GREEN on NS
+2026-04-16 05:56:48,314 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
+2026-04-16 05:56:52,829 - backend.core.intersection - INFO - ALL RED for 2.0s
+2026-04-16 05:56:54,964 - backend.core.intersection - INFO - GREEN on EW
+2026-04-16 05:56:59,047 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
+2026-04-16 05:57:03,548 - backend.core.intersection - INFO - ALL RED for 2.0s
+2026-04-16 05:57:05,549 - backend.core.intersection - INFO - GREEN on NS
+2026-04-16 05:57:09,700 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
+2026-04-16 05:57:14,200 - backend.core.intersection - INFO - ALL RED for 2.0s
+2026-04-16 05:57:16,206 - backend.core.intersection - INFO - GREEN on EW
+2026-04-16 05:57:20,298 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
+2026-04-16 05:57:24,809 - backend.core.intersection - INFO - ALL RED for 2.0s
+2026-04-16 05:57:26,812 - backend.core.intersection - INFO - GREEN on NS
+2026-04-16 05:57:30,891 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
+2026-04-16 05:57:35,395 - backend.core.intersection - INFO - ALL RED for 2.0s
+2026-04-16 05:57:37,410 - backend.core.intersection - INFO - GREEN on EW
+2026-04-16 05:57:41,499 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
+2026-04-16 05:57:46,004 - backend.core.intersection - INFO - ALL RED for 2.0s
+2026-04-16 05:57:48,007 - backend.core.intersection - INFO - GREEN on NS
+2026-04-16 05:57:52,082 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
+2026-04-16 05:57:56,594 - backend.core.intersection - INFO - ALL RED for 2.0s
+2026-04-16 05:57:58,604 - backend.core.intersection - INFO - GREEN on EW
+2026-04-16 05:58:02,694 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
+2026-04-16 05:58:07,204 - backend.core.intersection - INFO - ALL RED for 2.0s
+2026-04-16 05:58:09,208 - backend.core.intersection - INFO - GREEN on NS
+2026-04-16 05:58:14,324 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
+2026-04-16 05:58:18,837 - backend.core.intersection - INFO - ALL RED for 2.0s
+2026-04-16 05:58:20,844 - backend.core.intersection - INFO - GREEN on EW
+2026-04-16 05:58:24,908 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
+2026-04-16 05:58:29,413 - backend.core.intersection - INFO - ALL RED for 2.0s
+2026-04-16 05:58:31,428 - backend.core.intersection - INFO - GREEN on NS
+2026-04-16 05:58:35,507 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
+2026-04-16 05:58:40,009 - backend.core.intersection - INFO - ALL RED for 2.0s
+2026-04-16 05:58:42,012 - backend.core.intersection - INFO - GREEN on EW
+2026-04-16 05:58:46,103 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
+2026-04-16 05:58:50,611 - backend.core.intersection - INFO - ALL RED for 2.0s
+2026-04-16 05:58:52,625 - backend.core.intersection - INFO - GREEN on NS
+2026-04-16 05:58:56,710 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
+2026-04-16 05:59:01,215 - backend.core.intersection - INFO - ALL RED for 2.0s
+2026-04-16 05:59:03,220 - backend.core.intersection - INFO - GREEN on EW
+2026-04-16 05:59:07,333 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
+2026-04-16 05:59:11,844 - backend.core.intersection - INFO - ALL RED for 2.0s
+2026-04-16 05:59:13,851 - backend.core.intersection - INFO - GREEN on NS
+2026-04-16 05:59:17,960 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
+2026-04-16 05:59:22,474 - backend.core.intersection - INFO - ALL RED for 2.0s
+2026-04-16 05:59:24,500 - backend.core.intersection - INFO - GREEN on EW
+2026-04-16 05:59:29,599 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
+2026-04-16 05:59:34,110 - backend.core.intersection - INFO - ALL RED for 2.0s
+2026-04-16 05:59:36,114 - backend.core.intersection - INFO - GREEN on NS
+2026-04-16 05:59:40,309 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
+2026-04-16 05:59:44,823 - backend.core.intersection - INFO - ALL RED for 2.0s
+2026-04-16 05:59:46,837 - backend.core.intersection - INFO - GREEN on EW
+2026-04-16 05:59:50,922 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
+2026-04-16 05:59:55,429 - backend.core.intersection - INFO - ALL RED for 2.0s
+2026-04-16 05:59:57,436 - backend.core.intersection - INFO - GREEN on NS
+2026-04-16 06:00:00,358 - backend.api.websocket - ERROR - WebSocket error: no close frame received or sent
+2026-04-16 06:00:01,497 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
+2026-04-16 09:00:00,579 - backend.core.intersection - INFO - ALL RED for 2.0s
+2026-04-16 09:00:02,583 - backend.core.intersection - INFO - GREEN on EW
+2026-04-16 13:42:25,586 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
+2026-04-16 13:42:30,106 - backend.core.intersection - INFO - ALL RED for 2.0s
+2026-04-16 13:42:32,111 - backend.core.intersection - INFO - GREEN on NS
+2026-04-16 13:42:33,807 - backend.api.websocket - INFO - WebSocket client connected
+2026-04-16 13:43:04,545 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
+2026-04-16 13:43:09,049 - backend.core.intersection - INFO - ALL RED for 2.0s
+2026-04-16 13:43:11,052 - backend.core.intersection - INFO - GREEN on EW
+2026-04-16 13:43:34,711 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
+2026-04-16 13:43:39,226 - backend.core.intersection - INFO - ALL RED for 2.0s
+2026-04-16 13:43:41,228 - backend.core.intersection - INFO - GREEN on NS
+2026-04-16 13:44:19,610 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
+2026-04-16 13:44:24,120 - backend.core.intersection - INFO - ALL RED for 2.0s
+2026-04-16 13:44:26,124 - backend.core.intersection - INFO - GREEN on EW
+2026-04-16 13:44:56,569 - backend.core.emergency_detector - WARNING - EMERGENCY: Accident on East (confidence 90%)
+2026-04-16 13:44:56,569 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
+2026-04-16 13:45:01,070 - backend.core.intersection - INFO - ALL RED for 2.0s
+2026-04-16 13:45:03,082 - backend.core.intersection - INFO - GREEN on NS
+2026-04-16 13:45:34,651 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
+2026-04-16 13:45:39,153 - backend.core.intersection - INFO - ALL RED for 2.0s
+2026-04-16 13:45:41,164 - backend.core.intersection - INFO - GREEN on EW
+2026-04-16 13:46:05,298 - backend.core.intersection - INFO - YELLOW on EW for 4.5s
+2026-04-16 13:46:09,813 - backend.core.intersection - INFO - ALL RED for 2.0s
+2026-04-16 13:46:11,828 - backend.core.intersection - INFO - GREEN on NS
+2026-04-16 13:46:35,829 - backend.api.websocket - ERROR - WebSocket error: no close frame received or sent
+2026-04-16 16:46:35,573 - backend.core.emergency_detector - WARNING - EMERGENCY: School zone safety mode active
+2026-04-16 21:41:17,726 - backend.core.intersection - INFO - YELLOW on NS for 4.5s
+2026-04-16 21:41:21,168 - backend.core.simulation - INFO - Emergency handler cancelled
+2026-04-16 21:41:21,176 - backend.core.simulation - INFO - Vehicle spawner cancelled
